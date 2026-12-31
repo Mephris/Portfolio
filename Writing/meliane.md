@@ -2,90 +2,126 @@
 
 *Character and narrative design document · English · Athra*
 
-A character entry covering the public history, competing accounts, and unexplained behaviour of a porcelain reconstruction of a princess.
+A character entry covering the public history, competing accounts and unexplained behaviour of a porcelain reconstruction of a princess.
 
-The remembrance of a tragically murdered princess of the Vocar family. A year after marrying a young talent of Lune family. 
+A remembrance of a princess of the Vocar family, who died under mysterious circumstances a year after marrying a young talent of the Lune family.
 
-### Life of Meliane Vocar 
-The 4th princess of the Vocar family, widely feared by the nobility for her vengeful calm personality and capability in widely feared flesh-warping. 
+## Life of Meliane Vocar
 
-In her teens, Meliane Vocar has openly shown support for the first prince claim for the throne and taken the high society of the capital by storm as a silent flesh-warper, after her healing the mutilated face of an Lune family official. 
+The fourth princess of the Vocar family, widely feared among the nobility for her vengeful yet calm disposition and her proficiency in flesh-warping.
 
-In the next years, she has been quietly growing in skills, her artworks laid openly in the houses of her supporters, together with the beautiful faces they bore. 
+In her teens, Meliane Vocar openly supported the first prince's claim to the throne and took the high society of the capital by storm as a silent flesh-warper after healing the mutilated face of a Lune family official.
 
-In her twenties she lost her voice due to MTD, yet her appearance always remained free of the visual parts of the disease. 
+In the years that followed, she quietly honed her craft. Her works of art were openly displayed in the homes of her supporters, as were the beautiful faces they wore.
 
-She was known to openly worship the Fae Queen, Danu, and strived to make her face the closest to her dreamy visage. 
+In her twenties, she lost her voice to Magically Transmitted Disease (MTD), yet her appearance remained free of its visible symptoms.
 
-Meliane Vocar was found dead in her room, laid on the black sheeted bed, with violet flowers around her body and crystal growths devouring her flesh, while Lune family announced her death as a result of flesh warping spell gone wrong, the royal family openly admonished the claim due to Meliane's skill. 
+She was known to openly worship the Fae Queen, Danu, and strove to model her own face as closely as possible upon the Queen's dreamy visage.
 
-### Blue Queen Danann / Visage of Meliane Vocar
-After death of Meliane, her husband disappeared for years, often thought to be the reason of her death. Later on he was found in old Lune mansion, turned to crystal much like his late wife. In his lab was found a Doll made in her honor. 
+Meliane Vocar was found dead in her room, lying upon a bed of black sheets, violet flowers surrounding her body and crystal growths devouring her flesh.
 
-#### Visage of Meliane Vocar
-The perfect copy of Meliane Vocar, having foggy recollections of her past, sharing the quiet personality Meliane was "Loved" for as well as her hobbies, her paintings and sculptures often show the night skies and dreamy shapes. 
+While the Lune family attributed her death to a flesh-warping spell gone wrong, the royal family openly disputed the claim, citing Meliane's considerable skill.
 
-After being placed in the Grand Royal Theatre, she has taken the crowd before the show by a beautiful song, leaving those that heard it stunned for minutes after. 
+## Blue Queen Danann / Visage of Meliane Vocar
 
-The followers of Beauty, believe that Meliane succeeded in taking the form of the Fae Queen enough to gain a fraction of her voice. 
+Following Meliane's death, her husband disappeared for years, widely suspected of having had a hand in her demise. He was eventually found in an old Lune mansion, turned to crystal much like his late wife.
 
-#### Blue Queen Danann
-The more widely spread name of the visage, due to it being widely used by the followers of fae cultures, cults or religions. 
+Within his laboratory was found a Doll made in her honour.
 
-While in the country of her origin, and by more common sensed folk she is seen as an item, the more fervent cultists treat her as an item of worship... or a vessel possesed by the queen herself. 
+### The Visage of Meliane Vocar
 
-It is not known if Visage of Meliane has any connection to the Fae Queen... however the sudden skill of singing, the quirks beneath the naked night skies... and the disappearances surrounding the visage are hard to argue with.
+A perfect likeness of Meliane Vocar, possessing foggy recollections of her past and sharing both her hobbies and the quiet personality Meliane was "loved" for.
+
+Her paintings and sculptures often depict the night skies and dreamy shapes.
+
+After being placed in the Grand Royal Theatre, she captivated the audience with a beautiful song before a performance, leaving those who heard it stunned for minutes afterwards.
+
+The followers of Beauty believe that Meliane succeeded in assuming the likeness of the Fae Queen closely enough to inherit a fraction of her voice.
+
+### Blue Queen Danann
+
+The more widely known name of the Visage, particularly among followers of fae cultures, cults and religions.
+
+While in her country of origin, and among the more pragmatic folk, she is regarded as an object, the more fervent cultists consider her an object of worship... or a vessel possessed by the Queen herself.
+
+Whether the Visage of Meliane has any connection to the Fae Queen remains unknown. Her newfound ability to sing, her peculiar behaviour beneath the naked night skies... and the disappearances surrounding the Visage are, however, difficult to dismiss.
 
 ## Mysteries
 
-After showcase of the Visage, many accidental or coincedental things keep on happening. 
+Since the first public appearance of the Visage, a number of seemingly unrelated incidents have occurred.
 
-#### Cults
-Many Beauty cults keep on appearing in the capital, at first it was connected to the visage however the movements of cults is strictly avoidant to the Grand Royal Theatre, it is not known if its out of reverence or fear. 
+### Cults
 
-#### Dreams and Songs 
-People who hear the song of the Blue Queen seem to sleep deeply on the same night, often oversleeping which led to people taking longer vacations just for the act of hearing the Doll-song. 
+Numerous cults devoted to Beauty have emerged throughout the capital. Initially associated with the Visage, these cults conspicuously avoid the Grand Royal Theatre.
 
-Those few that fall asleep for long enough after Doll-song, wake up looking a little different, as if visited by an aesthetic fleshwarper. 
+Whether out of reverence or fear remains unknown.
 
-Additionally the people previously operated on by Meliane, have not aged a single day in the last decade. 
+### Dreams and Songs
 
-#### Visage weird placements. 
-The Doll, visage, is at this point commonly known to wander the Grand Theatre, at times going missing for short periods of time only to reappear days after with a bouquet of flowers. 
+Those who hear the song of the Blue Queen seem to sleep particularly deeply that night, often oversleeping. This has led some to take extended holidays for the sole purpose of hearing the Doll-song.
 
-Once asked about the flowers or its wearabouts during the missing time, the Visage simply answered it was visiting its other bed. 
+Those few who sleep long enough after hearing the Doll-song awaken looking a little different, as if visited by a flesh-warper specialising in aesthetics.
 
-#### Directives
-The Doll remains obedient to the doll directives:
-Doll have directives they have to listen at all times:
-- Do not hurt your owner
-- Do not kill inteligent creatures
-- Obey the command of your owner
-and added recently due to mass self mutilation and destruction of the Dolls. 
-- Do not end your own existance or break your body unless allowed.
+Additionally, those previously operated on by Meliane have not aged a single day in the last decade.
 
-However rather then treating them as hard rules, there were at times caught saying no to an imposed order, when then promptly asked about directives the Visage apologized and followed an order. 
+### The Visage's Wanderings
 
-##### Direct Directive Disobedience
-During Lune family experiment the Visage was told to mutilate appearance of a subject with fleshwarping.
+The Visage is commonly known to wander the Grand Royal Theatre, occasionally going missing, only to reappear days later with a bouquet of flowers.
 
-After an hour of time another team entering the room has found only the doll with bloodstains around its mouth cavity. No remains were found inside the Visage stomach cavity or throat. 
+When asked about the flowers or its whereabouts during one such absence, the Visage simply answered that it had been visiting its other bed.
 
-It is still unclear if the Doll is capable of forming a Homonculus after eating enough corpses or has the Hag capability of storing souls, however once pushed outside of Meliane comfort zone the hag instinct is theorized to kick in.
+### Directives
+
+All Dolls are bound by three directives:
+
+- Do not harm your owner.
+- Do not kill intelligent creatures.
+- Obey the commands of your owner.
+
+A fourth was recently added following widespread incidents of self-mutilation and destruction among Dolls.
+
+- Do not end your own existence or damage your body without permission.
+
+The Visage, however, does not appear to regard these as absolute rules. On several occasions, it has been observed refusing an order, only to apologise and comply when reminded of its directives.
+
+#### Disobedience
+
+During an experiment conducted by the Lune family, the Visage was instructed to mutilate the appearance of a subject through flesh-warping.
+
+An hour later, another team entered the room to find only the Doll, with bloodstains around its mouth. No remains were found within the Visage's stomach or throat.
+
+It remains unclear whether the Doll is capable of forming a Homunculus after consuming enough corpses or possesses the Hag's ability to store souls.
+
+It is theorised, however, that when the Visage is pushed beyond Meliane's comfort zone, the Hag's instincts take over.
 
 ## Doll Experiment 013: The Hag Doll
 
 *Writer-only background.*
 
-The act of crafting the visage does not make sense whenever put into time frame, the doll being found days after release of the official Doll technology by the Lune family. 
-However people are smarter then to pry into it. 
+The circumstances surrounding the creation of the Visage make little sense when placed within the established timeline. The Doll was discovered mere days after the Lune family officially unveiled their Doll technology.
 
-The crystalized corpse of the princess shortly after its burial was dug out by none other then her husband, under direct orders of an Lune Magus. To take flesh for an experiment of revival, the flesh was turned and sculpted into the inner mechanisms and magic machinery of the doll, while the outer shell was made of a spell resistant porcelain. The appearance was made using Meliane's research to the appearance of the Fae Queen. 
+People, however, know better than to pry.
 
-While the doll was made, Lune warriors has managed to capture a fleeting soul of a long running rampant hag. The spells on the shell were strict as with any doll, the soul of a hag was surprisingly plaint to the modifications. 
+Shortly after its burial, the crystallised corpse of the princess was exhumed by none other than her husband, acting under the direct orders of a Lune Magus.
 
-The process was going well, until night of death of Meliane's husband. Who sealed the laboratory in order to finish the work with his wife's soul instead. 
+Intended for an experiment in resurrection, her flesh was shaped and sculpted into the inner mechanisms and magical machinery of the Doll, while its outer shell was fashioned from spell-resistant porcelain. Its appearance was modelled upon Meliane's own research into the likeness of the Fae Queen.
 
-*It is only theorized what happened inside, for what public doesn't know is that the laboratory once opened.* Had a kneeling crysalized corpse of the lone scientist surrounded by soft necromantic energies, a doll with clear memories of Meliane Vocar, parts such as life-like hair, organic nails, tongue and internal organs, predatory sharp teeth akin to the hags, as well as a missing Hag Soul.
+During the construction of the Doll, Lune warriors managed to capture the fleeing soul of a Hag who had long run rampant.
+
+The spells placed upon the shell were as strict as those imposed upon any other Doll. The Hag's soul, however, proved surprisingly pliant under modification.
+
+The process was progressing smoothly until the night of Meliane's husband's death. He had sealed the laboratory, intending to complete the work using his wife's soul instead.
+
+*What transpired within the sealed laboratory remains a matter of speculation.*
+
+What the public does not know is what was found when the laboratory was opened.
+
+The crystallised corpse of the lone scientist, kneeling amidst faint necromantic energies.
+
+A Doll possessing clear memories of Meliane Vocar, lifelike hair, organic nails, a tongue, internal organs and sharp, predatory teeth akin to those of a Hag.
+
+And a missing Hag Soul.
+
+---
 
 [Original world bible entry](https://github.com/Mephris/Campaign-Notes/blob/main/20%20-%20The%20Atlas/Covenant%20of%20Vocar/Figures%20of%20Vocare/Vocare%20Royal%20Family/The%20Visage%20of%20Meliane%20Vocar.md) · [Doll lore](https://github.com/Mephris/Campaign-Notes/blob/main/20%20-%20The%20Atlas/Covenant%20of%20Vocar/Doll.md) · [Back to portfolio](../README.md)
