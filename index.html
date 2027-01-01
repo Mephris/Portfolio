@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonatan Ulatowski — Game & Narrative Design</title>
+<meta name="description" content="Explore Jonatan Ulatowski’s tabletop game design, worldbuilding and narrative writing, including Blood & Rust, Ambition and The Visage of Meliane Vocar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2096%2096%22%3E%3Cpath%20fill%3D%22%23983423%22%20fill-rule%3D%22evenodd%22%20d%3D%22M15%2012H46V16Q39%2016%2040%2023C41%2046%2043%2062%2056%2062C70%2062%2073%2047%2074%2023Q75%2016%2069%2016V12H91V16Q81%2016%2081%2024V47Q81%2054%2085%2056V59Q78%2059%2076%2054C68%2074%2045%2074%2036%2053V67C36%2094%203%2093%203%2073C3%2065%208%2060%2015%2060Q20%2060%2022%2057L23.5%2058Q22%2065%2016%2065C12%2065%209%2068%209%2073C9%2085%2027%2086%2027%2068V24Q27%2016%2015%2016Z%22%2F%3E%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#202520;--paper:#f8f5ed;--red:#983423;--line:#cfc9bb;--grey:#565950}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Segoe UI',Arial,sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+.wrap{width:85%;max-width:1180px;margin:auto}
+header,footer,nav,.head,.row,.logo{display:flex;align-items:center}
+header,footer,.head{justify-content:space-between}
+header{height:80px;border-bottom:1px solid var(--line)}
+nav{gap:clamp(16px,3vw,48px)}
+nav,footer,.back{font-size:14px;font-weight:550}
+header a,.row,.back,footer a{text-decoration:none}
+.logo{font:23px Georgia,serif;gap:12px;letter-spacing:-.7px}
+.logo svg{width:36px;color:var(--red)}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+canvas{display:block;width:100%;height:100%;position:absolute;inset:0;z-index:-1}
+.intro{padding:clamp(55px,5vw,86px) 0 clamp(98px,9vw,156px)}
+.eyebrow,.kind,.num,.meta{font:600 11px/1.5 'Segoe UI',Arial,sans-serif;text-transform:uppercase;letter-spacing:1.75px;color:var(--red)}
+.eyebrow:before{content:'';display:inline-block;width:28px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px}
+h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;font-weight:400;margin:0;line-height:1.06}
+.intro h1{font-size:clamp(78px,7.8vw,130px);letter-spacing:-.066em;line-height:.96;margin:19px 0 24px -4px}
+.intro p{font-size:clamp(16px,1.22vw,19px);max-width: min(415px,40%);margin:0 0 26px;color:#3c4039}
+.button{background:var(--red);padding:12px 21px;color:white;text-decoration:none;display:inline-flex;align-items:center;gap:25px;font-size:14px;font-weight:600;border-radius:3px}
+.button:hover{background:#772518;color:white}
+#work{padding-top:48px}
+h2{font-size:clamp(36px,3.55vw,52px);letter-spacing:-.045em}
+.head{padding-bottom:20px;border-bottom:1px solid var(--ink);align-items:baseline}
+.meta{color:var(--grey);font-weight:500;letter-spacing:1.2px}
+.row{padding:30px 0;border-bottom:1px solid var(--line);gap:3%}
+.num{font-family:Georgia;font-size:17px;font-weight:400}
+.worktitle{flex:1}
+h3{font-size:clamp(26px,2.4vw,36px);letter-spacing:-.035em;margin-top:5px}
+.row p{width:39%;margin:0;color:var(--grey);font-size:15px}
+.arrow{font:29px Georgia;min-width:42px;text-align:right}
+.row:hover .arrow{transform:translateX(4px)}
+#about{padding:68px 0;display:grid;grid-template-columns:1fr 1.55fr;gap:32px}
+#about p{margin:0 0 16px}
+#about a,.article a{color:var(--red)}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;gap:20px;flex-wrap:wrap}
+.article{display:none;max-width:700px;width:85%;margin:42px auto 80px}
+.article:target{display:block;outline:none;scroll-margin-top:100px}
+main:has(.article:target) .home{display:none}
+.article h1{font-size:clamp(42px,6vw,78px);letter-spacing:-.05em;margin:28px 0 15px}
+.article h2{margin:40px 0 15px;font-size:34px}
+.article h3,.article h4{margin-top:30px;font-size:25px}
+.article p,.article li{font:19px/1.72 Georgia,serif}
+.article hr{border:0;border-top:1px solid var(--line);margin:35px 0}
+.article .button{color:white}
+.article .kind{margin-top:48px}
+@media(max-width:780px){
+.wrap,.article{width:89%}header{height:67px}.logo{font-size:19px;gap:6px}.logo svg{width:28px}header nav a:last-child{display:none}
+.intro{padding:42px 0 0}.intro h1{font-size:clamp(64px,14vw,90px);margin-top:15px}.intro p{max-width:425px;margin-bottom:16px}
+canvas{position:relative;height:clamp(242px,59vw,350px);margin-top:-22px}
+.row{display:grid;grid-template-columns:27px 1fr 25px;gap:10px;padding:24px 0}.row p{grid-column:2/4;width:100%}.arrow{grid-area:1/3;min-width:0}
+#work{padding-top:32px}.meta{display:none}.kind,.eyebrow{font-size:10px;letter-spacing:1px}#about{display:block;padding:42px 0}#about h2{margin-bottom:20px}.article p,.article li{font-size:17px}
+}
+@media(max-width:365px){.logo svg{display:none}nav{gap:12px}.logo{font-size:17px}}
+@media print{header,footer,.back,.button{display:none}.article:target{margin:0;width:100%}}
+
+.row{align-items:flex-start;padding:42px 0;gap:0;display:grid;grid-template-columns:6% 34% 60%}
+.worktitle{padding-right:24px}.worktitle a{text-decoration:none}
+.row p{width:auto;color:var(--ink);font:18px/1.6 Georgia,serif;margin:0 0 1em}
+.copy h4{font:25px Georgia;margin:28px 0 12px;letter-spacing:-.03em}
+.read{font-size:15px;font-weight:600;color:var(--red)}
+@media(max-width:780px){.row{grid-template-columns:35px 1fr;padding:28px 0;row-gap:16px}.copy{grid-column:1/-1}.row p{font-size:17px}.worktitle{padding:0}.logo svg{display:block;width:25px}nav{gap:12px}}
+@media(max-width:380px){header nav{font-size:12px}.logo{font-size:16px}}
+
+.slides{display:grid;touch-action:pan-y pinch-zoom}
+.slide{grid-area:1/1;min-width:0}
+.slide[aria-hidden=true]{visibility:hidden}
+.slide h4{margin-top:0}
+.slide p:last-child{margin-bottom:0}
+.dots{display:flex;justify-content:center;margin:8px 0 0}
+.dots button{padding:0;width:38px;height:44px;background:transparent;border:0;cursor:pointer;display:grid;place-items:center}
+.dots button:before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid var(--red)}
+.dots button[aria-pressed=true]:before{background:var(--red)}
+.dots button:hover:before{transform:scale(1.2)}
+@media print{.slides{display:block}.slide[aria-hidden=true]{visibility:visible}.dots{display:none}.slide h4{margin-top:20px}}
+
+#work .row:last-child{border-bottom:none}
+#about{display:block;background:#1c2725;color:var(--paper);padding:0;text-align:center}
+#about .ridge{position:static;z-index:auto;background:var(--paper);height:clamp(96px,12vw,200px);width:100%}
+.bio{max-width:680px;width:87%;margin:auto;padding:28px 0 56px}
+#about h2{color:#f0a184;text-transform:uppercase;font:600 12px/1.5 'Segoe UI',sans-serif;letter-spacing:2.5px;margin:0 0 23px}
+#about p{margin:0 auto 20px;max-width:610px;color:#e0e1d8;line-height:1.72}
+#about .opener{font:clamp(27px,3vw,39px)/1.16 Georgia,serif;letter-spacing:-.032em;max-width:680px;color:var(--paper);margin-bottom:26px;text-wrap:balance}
+.signed{display:flex;align-items:center;justify-content:center;gap:12px;margin:30px 0;font:23px Georgia,serif;letter-spacing:-.6px}
+.signed svg{width:45px;color:#ed9678}
+.contact{display:flex;justify-content:center;gap:12px 30px;flex-wrap:wrap}
+#about a{color:#f5ae90;font-size:15px}
+#about a:hover{color:white}
+#about a:focus-visible{outline-color:#f5ae90}
+body:has(.home:not([hidden])) footer{background:#1c2725;color:#e0e1d8;border-color:#43504a;box-shadow:0 0 0 100vmax #1c2725;clip-path:inset(0 -100vmax)}
+body:has(.home:not([hidden])) footer a:hover{color:#f5ae90}
+@media(max-width:600px){#about p:not(.opener){text-align:left}.bio{padding:24px 0 42px}.contact{flex-direction:column}}
+</style></head>
+<body id="top">
+<header class="wrap"><a class="logo" href="#top"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 96 96"><path fill="currentColor" fill-rule="evenodd" d="M15 12H46V16Q39 16 40 23C41 46 43 62 56 62C70 62 73 47 74 23Q75 16 69 16V12H91V16Q81 16 81 24V47Q81 54 85 56V59Q78 59 76 54C68 74 45 74 36 53V67C36 94 3 93 3 73C3 65 8 60 15 60Q20 60 22 57L23.5 58Q22 65 16 65C12 65 9 68 9 73C9 85 27 86 27 68V24Q27 16 15 16Z"/></svg>Jonatan Ulatowski</a>
+<nav><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/Mephris/Portfolio">GitHub ↗</a></nav></header>
+<main>
+<div class="home">
+<div class="hero"><div class="wrap intro">
+<div class="eyebrow">Game design &amp; narrative design</div>
+<h1>Jonatan<br>Ulatowski</h1>
+<p>I design tabletop worlds around the people who live in them, the rules they follow and what happens when players get involved.</p>
+<a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+</div><canvas aria-hidden="true"></canvas></div>
+<section class="wrap" id="work"><div class="head"><h2>Selected work</h2><span class="meta">Tabletop games &amp; writing</span></div>
+<div class="row"><span class="num">01</span><div class="worktitle"><div class="kind">D&amp;D 5e · Sabi Islands</div><h3><a href="https://mephris.itch.io/blood-and-rust">Blood &amp; Rust</a></h3></div><div class="copy"><p>What started as an exploration of a post-apocalyptic fantasy setting eventually turned into a 72-page tabletop supplement inspired by Japanese folklore, where superstition is often rooted in fact.</p>
+<p>I enjoyed exploring how people would adapt to living in such a world. How would rituals once performed to maintain protective barriers gradually become little more than festivals of talisman painting for those who never leave the safety of their villages? How would those who venture into the red, scarred lands learn to live alongside the monsters that inhabit them?</p><h4>Modular exploration</h4><p>Given the scale of Sabi and my personal dislike of making maps at the time, I needed a way for players to explore the islands without their journeys becoming repetitive.</p>
+<p>I could, of course, have written an enormous bestiary. Instead, I chose to focus on the environments in which those creatures lived.</p>
+<p>Each environment introduces its own hazards, influences encounters and presents players with different problems to solve. I also wanted to reward players who spent their downtime preparing for a journey, giving their choice of equipment and supplies a meaningful role in exploration.</p><a class="read" href="https://mephris.itch.io/blood-and-rust">Get the supplement on itch.io ↗</a></div></div>
+<div class="row"><span class="num">02</span><div class="worktitle"><div class="kind">Mythology · Short fiction</div><h3><a href="#ambition">Ambition</a></h3></div><div class="copy"><p>After writing Blood &amp; Rust, I realised that if I wanted to create a coherent world across multiple setting supplements, I needed a world bible and a mythology that would hold true throughout all of them.</p>
+<p>Writing these myths became a rather personal endeavour. I drew from things I struggled with and lessons I had learned along the way, giving each Aspect a struggle of its own to overcome throughout its Age. In learning to understand themselves and tame their own domains, they would shape the world around them.</p>
+<p>Ambition is one such creation myth. A story of self-worth, self-acceptance and the desire to become something more.</p><a class="read" href="#ambition">Read the opening chapter →</a></div></div>
+<div class="row"><span class="num">03</span><div class="worktitle"><div class="kind">Character dossier · Plot hook</div><h3><a href="#meliane">The Visage of Meliane Vocar</a></h3></div><div class="copy"><p>Having established the mythology of Athra, I gradually worked my way down from the Aspects to the countries, factions and finally the individuals inhabiting this world. I wanted to find stories through which players could discover these factions and what they stood for.</p>
+<p>Meliane is one such story. A princess who spent her life sculpting flesh, only to have her own sculpted into a celebrated work of art after her death.</p>
+<p>Written as a character dossier and a potential campaign hook, her story explores the inhumanity of the Lune family, as well as how mortals perceive the Aspects and their influence on the world.</p><a class="read" href="#meliane">Read the dossier →</a></div></div></section>
+<section id="about">
+<canvas class="ridge" aria-hidden="true"></canvas>
+<div class="bio">
+<h2>About me</h2>
+<p class="opener">I have a tendency to look at things and wonder how I would have made them differently. Occasionally, I find out.</p>
+<p>Sometimes that leads to a new gameplay mechanic, sometimes to a setting supplement, and occasionally to spending considerably more time developing a tool than I would have spent doing the thing it was supposed to simplify.</p>
+<p>I’m a game designer and tabletop Game Master based in Łódź, Poland. I studied computer science at the University of Łódź, specialising in computer graphics and game design. For my thesis, I built a Unity prototype that adapts enemy behaviour to control the pacing of a horror game.</p>
+<div class="signed"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 96 96"><path fill="currentColor" fill-rule="evenodd" d="M15 12H46V16Q39 16 40 23C41 46 43 62 56 62C70 62 73 47 74 23Q75 16 69 16V12H91V16Q81 16 81 24V47Q81 54 85 56V59Q78 59 76 54C68 74 45 74 36 53V67C36 94 3 93 3 73C3 65 8 60 15 60Q20 60 22 57L23.5 58Q22 65 16 65C12 65 9 68 9 73C9 85 27 86 27 68V24Q27 16 15 16Z"/></svg>Jonatan Ulatowski</div>
+<div class="contact"><a href="https://www.linkedin.com/in/jonatan-ulatowski-385195270/">Get in touch on LinkedIn ↗</a><a href="https://github.com/Mephris/Campaign-Notes">Explore the Athra world bible ↗</a></div>
+</div></section>
+</div>
+
+<article class="article" tabindex="-1" id="meliane"><a class="back" href="#work">← Selected work</a><div class="kind">Character dossier · Plot hook</div><h1>The Visage of Meliane Vocar</h1>
+<p><em>Character and narrative design document · English · Athra</em></p>
+
+<p>A remembrance of a princess of the Vocar family, who died under mysterious circumstances a year after marrying a young talent of the Lune family.</p>
+<h2>Life of Meliane Vocar</h2>
+<p>The fourth princess of the Vocar family, widely feared among the nobility for her vengeful yet calm disposition and her proficiency in flesh-warping.</p>
+<p>In her teens, Meliane Vocar openly supported the first prince's claim to the throne and took the high society of the capital by storm as a silent flesh-warper after healing the mutilated face of a Lune family official.</p>
+<p>In the years that followed, she quietly honed her craft. Her works of art were openly displayed in the homes of her supporters, as were the beautiful faces they wore.</p>
+<p>In her twenties, she lost her voice to Magically Transmitted Disease (MTD), yet her appearance remained free of its visible symptoms.</p>
+<p>She was known to openly worship the Fae Queen, Danu, and strove to model her own face as closely as possible upon the Queen's dreamy visage.</p>
+<p>Meliane Vocar was found dead in her room, lying upon a bed of black sheets, violet flowers surrounding her body and crystal growths devouring her flesh.</p>
+<p>While the Lune family attributed her death to a flesh-warping spell gone wrong, the royal family openly disputed the claim, citing Meliane's considerable skill.</p>
+<h2>Blue Queen Danann / Visage of Meliane Vocar</h2>
+<p>Following Meliane's death, her husband disappeared for years, widely suspected of having had a hand in her demise. He was eventually found in an old Lune mansion, turned to crystal much like his late wife.</p>
+<p>Within his laboratory was found a Doll made in her honour.</p>
+<h3>The Visage of Meliane Vocar</h3>
+<p>A perfect likeness of Meliane Vocar, possessing foggy recollections of her past and sharing both her hobbies and the quiet personality Meliane was "loved" for.</p>
+<p>Her paintings and sculptures often depict the night skies and dreamy shapes.</p>
+<p>After being placed in the Grand Royal Theatre, she captivated the audience with a beautiful song before a performance, leaving those who heard it stunned for minutes afterwards.</p>
+<p>The followers of Beauty believe that Meliane succeeded in assuming the likeness of the Fae Queen closely enough to inherit a fraction of her voice.</p>
+<h3>Blue Queen Danann</h3>
+<p>The more widely known name of the Visage, particularly among followers of fae cultures, cults and religions.</p>
+<p>While in her country of origin, and among the more pragmatic folk, she is regarded as an object, the more fervent cultists consider her an object of worship... or a vessel possessed by the Queen herself.</p>
+<p>Whether the Visage of Meliane has any connection to the Fae Queen remains unknown. Her newfound ability to sing, her peculiar behaviour beneath the naked night skies... and the disappearances surrounding the Visage are, however, difficult to dismiss.</p>
+<h2>Mysteries</h2>
+<p>Since the first public appearance of the Visage, a number of seemingly unrelated incidents have occurred.</p>
+<h3>Cults</h3>
+<p>Numerous cults devoted to Beauty have emerged throughout the capital. Initially associated with the Visage, these cults conspicuously avoid the Grand Royal Theatre.</p>
+<p>Whether out of reverence or fear remains unknown.</p>
+<h3>Dreams and Songs</h3>
+<p>Those who hear the song of the Blue Queen seem to sleep particularly deeply that night, often oversleeping. This has led some to take extended holidays for the sole purpose of hearing the Doll-song.</p>
+<p>Those few who sleep long enough after hearing the Doll-song awaken looking a little different, as if visited by a flesh-warper specialising in aesthetics.</p>
+<p>Additionally, those previously operated on by Meliane have not aged a single day in the last decade.</p>
+<h3>The Visage's Wanderings</h3>
+<p>The Visage is commonly known to wander the Grand Royal Theatre, occasionally going missing, only to reappear days later with a bouquet of flowers.</p>
+<p>When asked about the flowers or its whereabouts during one such absence, the Visage simply answered that it had been visiting its other bed.</p>
+<h3>Directives</h3>
+<p>All Dolls are bound by three directives:</p>
+<ul>
+<li>Do not harm your owner.</li>
+<li>Do not kill intelligent creatures.</li>
+<li>Obey the commands of your owner.</li>
+</ul>
+<p>A fourth was recently added following widespread incidents of self-mutilation and destruction among Dolls.</p>
+<ul>
+<li>Do not end your own existence or damage your body without permission.</li>
+</ul>
+<p>The Visage, however, does not appear to regard these as absolute rules. On several occasions, it has been observed refusing an order, only to apologise and comply when reminded of its directives.</p>
+<h4>Disobedience</h4>
+<p>During an experiment conducted by the Lune family, the Visage was instructed to mutilate the appearance of a subject through flesh-warping.</p>
+<p>An hour later, another team entered the room to find only the Doll, with bloodstains around its mouth. No remains were found within the Visage's stomach or throat.</p>
+<p>It remains unclear whether the Doll is capable of forming a Homunculus after consuming enough corpses or possesses the Hag's ability to store souls.</p>
+<p>It is theorised, however, that when the Visage is pushed beyond Meliane's comfort zone, the Hag's instincts take over.</p>
+<h2>Doll Experiment 013: The Hag Doll</h2>
+<p><em>Writer-only background.</em></p>
+<p>The circumstances surrounding the creation of the Visage make little sense when placed within the established timeline. The Doll was discovered mere days after the Lune family officially unveiled their Doll technology.</p>
+<p>People, however, know better than to pry.</p>
+<p>Shortly after its burial, the crystallised corpse of the princess was exhumed by none other than her husband, acting under the direct orders of a Lune Magus.</p>
+<p>Intended for an experiment in resurrection, her flesh was shaped and sculpted into the inner mechanisms and magical machinery of the Doll, while its outer shell was fashioned from spell-resistant porcelain. Its appearance was modelled upon Meliane's own research into the likeness of the Fae Queen.</p>
+<p>During the construction of the Doll, Lune warriors managed to capture the fleeing soul of a Hag who had long run rampant.</p>
+<p>The spells placed upon the shell were as strict as those imposed upon any other Doll. The Hag's soul, however, proved surprisingly pliant under modification.</p>
+<p>The process was progressing smoothly until the night of Meliane's husband's death. He had sealed the laboratory, intending to complete the work using his wife's soul instead.</p>
+<p><em>What transpired within the sealed laboratory remains a matter of speculation.</em></p>
+<p>What the public does not know is what was found when the laboratory was opened.</p>
+<p>The crystallised corpse of the lone scientist, kneeling amidst faint necromantic energies.</p>
+<p>A Doll possessing clear memories of Meliane Vocar, lifelike hair, organic nails, a tongue, internal organs and sharp, predatory teeth akin to those of a Hag.</p>
+<p>And a missing Hag Soul.</p>
+<hr>
+<p><a href="https://github.com/Mephris/Campaign-Notes/blob/main/20%20-%20The%20Atlas/Covenant%20of%20Vocar/Figures%20of%20Vocare/Vocare%20Royal%20Family/The%20Visage%20of%20Meliane%20Vocar.md">Original world bible entry</a> · <a href="https://github.com/Mephris/Campaign-Notes/blob/main/20%20-%20The%20Atlas/Covenant%20of%20Vocar/Doll.md">Doll lore</a></p><hr><a class="back" href="#work">← All projects</a></article>
+<article class="article" tabindex="-1" id="ambition"><a class="back" href="#work">← Selected work</a><div class="kind">Mythology · Short fiction</div><h1>Ambition</h1>
+<p><em>Mythological narrative · English · Athra</em></p>
+
+<h2>Birth of Ambition</h2>
+<p>As the Spirit World was drowned in screams and laughter of Spirits, there was a young spark that walked the Spirit World, an Aspect, its mind bound in awe of the Fae Cinn courts and the endless sky-dress of Danu. It had decided to make a robe of its own, to find a people of its own, and set out to act.</p>
+<p>During his travels, he found a young dreamer surrounded by silvery strands, a weaver who wove them into beautiful fabrics. So they spoke, and for Ambition the weaver wove a beautiful robe, pale and stainless.</p>
+<p><em>In return they asked for a name, for naught is free in this world, and they were named "The Best Weaver."</em></p>
+<p>Ambition held the robe to the light and was satisfied. Danu had her sky-dress. Now he had one too.</p>
+<p>So he travelled onward, satisfied, and he found an old dreamer surrounded by many shimmering stones, a smith. And so he asked them to make him a beautiful, ornate dagger, so he might protect himself and no longer just hide from the ferocious Spirits.</p>
+<p><em>In return they asked for a name, for naught is free in this world, and they were named "The Best Smith."</em></p>
+<p>Ambition turned the dagger in his hand and felt safer. Empathy had his vast Nameless world to retreat to. Now he had something to protect himself with too.</p>
+<p>The newborn Aspect travelled further, hiding when he could, attacking when he should, and he came across a great stone manor before which he saw a dreamer, a stoneworker. And so he asked him to make him a manor of shadows, one that would hide within the shadow of Ambition.</p>
+<p><em>In return they asked for a name, for naught is free in this world, and they were named "The Best Mason."</em></p>
+<p>Ambition stood before his shadow manor and felt, for the first time, close to something. He had a robe. He had a blade. He had a home. He had things to show. He wondered if the other Aspects would look at what he had built and finally see him standing among them.</p>
+<p>Thus did the first goal come to its end. And young Ambition travelled the surface of the Spirit World, satisfied and bright. He then turned around and set out to gather a people of his own.</p>
+<p>He roamed the Spirit World and met Spirits many, but none would follow.</p>
+<p>One day, while gathering flowers for his brew, he met an old, hunched dreamer sitting by the roadside. The dreamer looked at him — at his pale robe, his ornate dagger, his shadow manor trailing behind — and said nothing about any of it. Just held out a bouquet of beautiful, deep violet flowers.</p>
+<p>Ambition waited for the ask. The name. The price.</p>
+<p>But the dreamer stayed silent in the giving.</p>
+<p>So did he drink happily of the sweet brew made from the gifted flowers, and the confidence of his deeds carried him into a deep slumber.</p>
+<p>He found himself stripped of all but the spark he began as. No more did he have the beauty of his robe, no more the protection of his dagger, no more the comfort of his home. With all his gifts gone, he looked at himself, the insignificant spark, and sat in the dark for a long time, trying to think why he had forgotten.</p>
+<p><em>Naught is free in this World.</em></p>
+<hr>
+<p><em>Birth of Ambition is the opening chapter of Ambition's story within the Age of Miracles, a creation myth following the journeys of Life and Ambition as they come to understand their own domains.</em></p>
+<p><strong><a href="https://github.com/Mephris/Campaign-Notes/blob/main/00%20-%20Cosmology%20%28Ages%2C%20Foundation%29/01%20-%20Timeline%20%28Ages%29/3%20-%20Age%20of%20Miracles%20-%20Life%20%26%20Ambition.md#birth-of-life">Continue reading the Age of Miracles →</a></strong></p><hr><a class="back" href="#work">← All projects</a></article>
+
+</main>
+<footer class="wrap"><a href="#top">Jonatan Ulatowski ↑</a><nav><a href="https://github.com/Mephris/Portfolio">GitHub ↗</a><a href="https://mephris.itch.io">itch.io ↗</a><a href="https://www.linkedin.com/in/jonatan-ulatowski-385195270/">LinkedIn ↗</a></nav></footer>
+<script>
+document.querySelectorAll('.copy').forEach(copy=>{
+ const parts=[[]];
+ for(const el of [...copy.children]){
+  if(el.matches('.read'))break;
+  if(el.matches('h4')&&parts.at(-1).length)parts.push([]);
+  parts.at(-1).push(el);
+ }
+ if(parts.length<2)return;
+ const slides=document.createElement('div'),dots=document.createElement('div');
+ slides.className='slides';slides.setAttribute('aria-live','polite');
+ dots.className='dots';dots.setAttribute('role','group');dots.setAttribute('aria-label','Project slides');
+ copy.prepend(slides,dots);
+ let current=0;
+ function show(i){
+  current=(i+parts.length)%parts.length;
+  parts.forEach((_,n)=>{
+   slides.children[n].setAttribute('aria-hidden',String(n!==current));
+   dots.children[n].setAttribute('aria-pressed',String(n===current));
+  });
+ }
+ parts.forEach((part,i)=>{
+  const panel=document.createElement('div'),btn=document.createElement('button');
+  panel.className='slide';panel.append(...part);slides.append(panel);
+  const title=panel.querySelector('h4')?.textContent||'Setting overview';
+  btn.type='button';btn.title=title;btn.setAttribute('aria-label',title+', slide '+(i+1)+' of '+parts.length);
+  btn.onclick=()=>show(i);dots.append(btn);
+ });
+ show(0);
+ dots.onkeydown=e=>{
+  if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+  e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1));dots.children[current].focus({preventScroll:true});
+ };
+ let start;
+ slides.onpointerdown=e=>{if(e.pointerType==='touch'&&e.isPrimary)start=e};
+ slides.onpointercancel=()=>start=null;
+ slides.onpointerup=e=>{
+  if(!start||start.pointerId!==e.pointerId)return;
+  const dx=e.clientX-start.clientX,dy=e.clientY-start.clientY;start=null;
+  if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.5)show(current+(dx<0?1:-1));
+ };
+});
+
+const canvas=document.querySelector('canvas'),c=canvas.getContext('2d');
+function paint(){
+const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
+const ratio=Math.min(2,window.devicePixelRatio||1);
+canvas.width=w*ratio;canvas.height=h*ratio;
+const small=w<781,W=small?850:1440,H=600;
+c.scale(w*ratio/W,h*ratio/H);if(small)c.translate(-590,0);
+let seed=71;const r=()=>((seed=seed*16807%2147483647)/2147483647);
+function shape(points,col,stroke=0){
+ c.beginPath();for(const [x,y] of points)c.lineTo(x,y);
+ if(stroke){c.strokeStyle=col;c.lineWidth=stroke;c.stroke()}else{c.fillStyle=col;c.fill()}
+}
+const ink='#1c2725',red='#a73422',paper='#f8f5ed';
+c.fillStyle=paper;c.fillRect(0,0,1440,H);
+c.fillStyle='#c44830';c.beginPath();c.ellipse(1050,207,Math.min(132,132*h*W/(w*H)),Math.min(132,132*w*H/(h*W)),0,0,7);c.fill();
+for(let i=0;i<36;i++){let x=r()*750+610,y=r()*185+125;c.fillStyle='rgba(248,245,237,.46)';c.fillRect(x,y,30+r()*270,r()*3)}
+function pine(x,y,s,color){
+ c.save();c.translate(x,y);c.scale(s,s);c.rotate((r()-.5)*.24);
+ shape([[-1.4,2],[0,-60],[1.6,2]],color);
+ for(let i=0;i<17;i++){let a=-58+2.9*i,b=(i+2)*(.55+r()*.45);for(let d of [-1,1])shape([[0,a],[b*d*.6,a+6],[b*d,a+6+r()*5],[b*d*.45,a+8],[0,a+11]],color)}
+ c.restore()
+}
+function hill(coords,col,base=600,trees=0){
+ let pts=[],noise=0;
+ for(let i=1;i<coords.length;i++){let [x0,y0]=coords[i-1],[x1,y1]=coords[i];
+ for(let x=x0;x<x1;x+=2){noise=noise*.91+(r()-.5)*7;let y=y0+(y1-y0)*(x-x0)/(x1-x0)+noise;pts.push([x,y]);if(trees&&r()<.21)pine(x,y+5,trees*(.12+r()*.84),col)}}
+ shape([...pts,[pts.at(-1)[0],base],[pts[0][0],base]],col)
+}
+function mist(y,b){
+ let g=c.createLinearGradient(0,y,0,b);g.addColorStop(0,'#f8f5ed00');g.addColorStop(1,paper);c.fillStyle=g;c.fillRect(0,y,1440,b-y)
+}
+hill([[400,405],[650,300],[728,319],[831,229],[889,267],[969,230],[1037,304],[1278,186],[1312,209],[1440,147]],'#c5beb0',435);
+mist(262,435);
+hill([[330,460],[570,347],[631,368],[754,304],[896,364],[1000,318],[1100,389],[1300,260],[1440,279]],'#90988f',443,.25);
+mist(332,443);
+hill([[477,430],[675,351],[750,374],[945,427],[970,443],[1020,423],[1085,403],[1195,355],[1360,305],[1440,213]],'#516461',448,.54);
+mist(392,448);
+c.fillStyle='#e2dfd3';c.fillRect(0,448,1440,152);
+for(let i=0;i<800;i++){let x=r()*1440,y=448+r()*152;c.fillStyle=x>980&&x<1100&&r()<.32?'#cf7556':r()<.5?'#faf8ed':'#babcb2';c.fillRect(x,y,r()*60,r()*1.7)}
+hill([[0,600],[382,525],[529,427],[641,399],[803,470],[868,493]],'#465953',495,.49)
+let fade=c.createLinearGradient(small?405:525,0,small?780:790,0);fade.addColorStop(0,paper);fade.addColorStop(1,'#f8f5ed00');c.fillStyle=fade;c.fillRect(0,0,790,601)
+hill([[0,521],[85,549],[233,583],[366,574],[508,523],[700,579],[800,594],[910,544],[1030,539],[1142,430],[1230,425],[1341,383],[1440,341]],'#293a35',605,.4)
+hill([[0,570],[197,605],[390,564],[537,590],[684,613],[881,587],[1060,543],[1180,437],[1267,451],[1440,395]],ink,610);
+for(let i=0;i<24;i++){let x=1290+r()*150;pine(x,453-(x-1290)*.35,(x-1230)/95*(.5+r()),ink)}
+for(let i=0;i<15;i++)pine(928+r()*150,555,.32+r()*.6,ink)
+for(let [x,y,s] of [[782,180,9],[817,169,6],[847,194,10],[883,145,7],[864,157,5],[898,181,4],[820,215,5]])shape([[x-s,y-3],[x-3,y-2],[x,y+1],[x+4,y-4],[x+s,y-5],[x+4,y-2],[x,y+3]],ink)
+let im=c.getImageData(0,0,canvas.width,canvas.height),data=im.data;for(let i=0;i<data.length;i+=4){let v=(r()-.5)*(data[i]<230?23:8);for(let j=0;j<3;j++)data[i+j]+=v}c.putImageData(im,0,0)
+}
+new ResizeObserver(paint).observe(canvas)
+function route(){
+ const a=document.querySelector('.article:target'),home=document.querySelector('.home');
+ home.hidden=!!a;
+ document.title=(a?a.querySelector('h1').textContent+' — Jonatan Ulatowski':'Jonatan Ulatowski — Game & Narrative Design');
+ if(a){window.scrollTo(0,0);a.focus({preventScroll:true})}
+ else if(location.hash){document.getElementById(location.hash.slice(1))?.scrollIntoView()}
+}
+addEventListener('hashchange',route);route()
+
+
+
+const ridge=document.querySelector('.ridge');
+new ResizeObserver(()=>{
+ const w=ridge.clientWidth,h=ridge.clientHeight;if(!w||!h)return;
+ const scale=Math.min(2,window.devicePixelRatio||1);
+ ridge.width=w*scale;ridge.height=h*scale;
+ const c=ridge.getContext('2d'),W=180*w/h;
+ c.scale(ridge.width/W,ridge.height/180);
+ let seed=127;const r=()=>((seed=seed*16807%2147483647)/2147483647);
+ function shape(points,col,stroke=0){
+ c.beginPath();for(const [x,y] of points)c.lineTo(x,y);
+ if(stroke){c.strokeStyle=col;c.lineWidth=stroke;c.stroke()}else{c.fillStyle=col;c.fill()}
+}
+const ink='#1c2725',red='#a73422',paper='#f8f5ed';
+function pine(x,y,s,color){
+ c.save();c.translate(x,y);c.scale(s,s);c.rotate((r()-.5)*.24);
+ shape([[-1.4,2],[0,-60],[1.6,2]],color);
+ for(let i=0;i<17;i++){let a=-58+2.9*i,b=(i+2)*(.55+r()*.45);for(let d of [-1,1])shape([[0,a],[b*d*.6,a+6],[b*d,a+6+r()*5],[b*d*.45,a+8],[0,a+11]],color)}
+ c.restore()
+}
+function hill(coords,col,base=600,trees=0){
+ let pts=[],noise=0;
+ for(let i=1;i<coords.length;i++){let [x0,y0]=coords[i-1],[x1,y1]=coords[i];
+ for(let x=x0;x<x1;x+=2){noise=noise*.91+(r()-.5)*7;let y=y0+(y1-y0)*(x-x0)/(x1-x0)+noise;pts.push([x,y]);if(trees&&r()<.21)pine(x,y+5,trees*(.12+r()*.84),col)}}
+ shape([...pts,[pts.at(-1)[0],base],[pts[0][0],base]],col)
+}
+
+ c.fillStyle='#bd5035';c.beginPath();c.arc(W*.72,80,40,0,Math.PI*2);c.fill();
+ const line=(ys,col,d)=>hill(ys.map((y,i)=>[-5+(W+10)*i/(ys.length-1),y]),col,185,d);
+ line([79,92,62,107,130,101,110,79,99,62,85],'#c0c2b6',.18);
+ line([61,86,108,93,123,128,100,122,77,87,46],'#778983',.34);
+ line([90,122,111,135,156,140,132,107,117,82,66],'#405650',.53);
+ line([56,94,137,150,141,166,135,139,112,104,52],ink,.77);
+}).observe(ridge);
+</script></body></html>
+
